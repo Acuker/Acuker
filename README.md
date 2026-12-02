@@ -4,15 +4,13 @@
 
 <!-- player card -->
 <div align="center">
-  <img src="./player_card.png" alt="ACUKER · retro player card" width="800">
+  <img src="./player_card.gif" alt="ACUKER · retro player card" width="800">
 </div>
 
-<!-- terminal -->
-```text
-> ⌨️ C:\Acuker> git commit -m "still going"
-> [main a1b2c3d] still going
->  1 file changed, +1 -0
-```
+<!-- boot log -->
+<div align="center">
+  <img src="./boot_card.gif" alt="ACUKER · pixel boot log" width="800">
+</div>
 
 <!-- quests -->
 ## ⚔️ CURRENT QUESTS
@@ -26,14 +24,14 @@
 <h2>📊 PLAYER STATS</h2>
 
 <div align="center">
-  <img src="./stats_card.png" alt="ACUKER · pixel stats HUD" width="800">
+  <img src="./stats_card.gif" alt="ACUKER · pixel stats HUD" width="800">
 </div>
 
 <!-- trophy -->
 <h2>🏆 ACHIEVEMENTS</h2>
 
 <div align="center">
-  <img src="./trophy_card.png" alt="ACUKER · pixel achievements" width="800">
+  <img src="./trophy_card.gif" alt="ACUKER · pixel achievements" width="800">
 </div>
 
 <!-- skills -->
@@ -52,6 +50,20 @@
   <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="leetcode">
 </div>
 
+<!-- skill tree -->
+<h2>🌲 SKILL TREE</h2>
+
+<div align="center">
+  <img src="./skill_card.gif" alt="ACUKER · pixel skill tree" width="800">
+</div>
+
+<!-- now playing -->
+<h2>🎵 NOW PLAYING</h2>
+
+<div align="center">
+  <img src="./nowplaying.gif" alt="ACUKER · pixel equalizer" width="800">
+</div>
+
 <!-- hud counters -->
 <div align="center">
   <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&label=REPOS&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FAcuker&color=2de2e3&labelColor=0d1117" alt="repos">
@@ -67,6 +79,11 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Acuker/Acuker/output/snake-dark.svg">
     <img src="https://raw.githubusercontent.com/Acuker/Acuker/output/snake.svg" alt="contribution snake">
   </picture>
+</div>
+
+<!-- continue -->
+<div align="center">
+  <img src="./continue.gif" alt="ACUKER · continue countdown" width="800">
 </div>
 
 <!-- footer wave -->

@@ -2,13 +2,6 @@
   <img src="./banner.gif" alt="ACUKER · pixel synthwave banner" width="800">
 </div>
 
-<!-- typing -->
-<div align="center">
-  <a href="https://github.com/Acuker">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=2600&pause=800&color=FF2BD6&center=true&vCenter=true&random=false&width=640&lines=ACUKER+%3A%3A+PIXEL+BUILDER;LVL+27+%3A%3A+HP+99+MP+88;PYTHON+NODE+POWERSHELL;PRESS+START+TO+CONTINUE" alt="typing">
-  </a>
-</div>
-
 <!-- player card -->
 <div align="center">
   <img src="./player_card.png" alt="ACUKER · retro player card" width="440">
@@ -33,19 +26,14 @@
 <h2>📊 PLAYER STATS</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Acuker&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff2bd6&icon_color=ffd23f&text_color=c9d1d9" height="165" alt="stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Acuker&layout=compact&hide_border=true&bg_color=0d1117&title_color=2de2e3&text_color=c9d1d9" height="165" alt="top langs">
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Acuker&hide_border=true&background=0D1117&fire=FF2BD6&ring=2DE2E3&currStreakLabel=FFD23F" height="165" alt="streak">
+  <img src="./stats_card.png" alt="ACUKER · pixel stats HUD" width="440">
 </div>
 
 <!-- trophy -->
 <h2>🏆 ACHIEVEMENTS</h2>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Acuker&theme=radical&no-frame=true&no-bg=true&row=1&column=6&margin-w=8" alt="trophies">
+  <img src="./trophy_card.png" alt="ACUKER · pixel achievements" width="440">
 </div>
 
 <!-- skills -->
@@ -69,13 +57,6 @@
   <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&label=REPOS&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FAcuker&color=2de2e3&labelColor=0d1117" alt="repos">
   <img src="https://img.shields.io/github/stars/Acuker?style=flat-square&color=ffd23f&labelColor=0d1117&label=STARS" alt="stars">
   <img src="https://komarev.com/ghpvc/?username=Acuker&style=flat-square&color=blueviolet&label=PROFILE+VIEWS" alt="views">
-</div>
-
-<!-- activity graph -->
-<h2>📈 ACTIVITY GRAPH</h2>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Acuker&theme=react-dark&hide_border=true&area=true&bg_color=0d1117&color=2de2e3&line=ff2bd6&point=ffd23f" alt="activity graph">
 </div>
 
 <!-- snake -->

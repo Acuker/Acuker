@@ -1,41 +1,41 @@
 <div align="center">
-  <img src="./banner.gif" alt="ACUKER · pixel synthwave banner" width="800">
+  <img src="./banner.png" alt="ACUKER 路 pixel synthwave banner" width="800">
 </div>
 
 <!-- player card -->
 <div align="center">
-  <img src="./player_card.gif" alt="ACUKER · retro player card" width="800">
+  <img src="./player_card.png" alt="ACUKER 路 retro player card" width="800">
 </div>
 
 <!-- boot log -->
 <div align="center">
-  <img src="./boot_card.gif" alt="ACUKER · pixel boot log" width="800">
+  <img src="./boot_card.png" alt="ACUKER 路 pixel boot log" width="800">
 </div>
 
 <!-- quests -->
-## ⚔️ CURRENT QUESTS
+## 鈿旓笍 CURRENT QUESTS
 
-- 🐍 **Python / Node.js / PowerShell** — daily drivers
-- 📚 **LeetCode** — Top-100 grinding, one problem a day
-- 🎮 **Pixel art** — banners & cards drawn pixel by pixel
-- 💾 **Git** — every project deserves a private backup
+- 馃悕 **Python / Node.js / PowerShell** 鈥?daily drivers
+- 馃摎 **LeetCode** 鈥?Top-100 grinding, one problem a day
+- 馃幃 **Pixel art** 鈥?banners & cards drawn pixel by pixel
+- 馃捑 **Git** 鈥?every project deserves a private backup
 
 <!-- stats -->
-<h2>📊 PLAYER STATS</h2>
+<h2>馃搳 PLAYER STATS</h2>
 
 <div align="center">
-  <img src="./stats_card.gif" alt="ACUKER · pixel stats HUD" width="800">
+  <img src="./stats_card.png" alt="ACUKER 路 pixel stats HUD" width="800">
 </div>
 
 <!-- trophy -->
-<h2>🏆 ACHIEVEMENTS</h2>
+<h2>馃弳 ACHIEVEMENTS</h2>
 
 <div align="center">
-  <img src="./trophy_card.gif" alt="ACUKER · pixel achievements" width="800">
+  <img src="./trophy_card.png" alt="ACUKER 路 pixel achievements" width="800">
 </div>
 
 <!-- skills -->
-<h2>🛠️ INVENTORY</h2>
+<h2>馃洜锔?INVENTORY</h2>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py,nodejs,ps,git,vscode,md&theme=dark" alt="skills">
@@ -51,17 +51,17 @@
 </div>
 
 <!-- skill tree -->
-<h2>🌲 SKILL TREE</h2>
+<h2>馃尣 SKILL TREE</h2>
 
 <div align="center">
-  <img src="./skill_card.gif" alt="ACUKER · pixel skill tree" width="800">
+  <img src="./skill_card.png" alt="ACUKER 路 pixel skill tree" width="800">
 </div>
 
 <!-- now playing -->
-<h2>🎵 NOW PLAYING</h2>
+<h2>馃幍 NOW PLAYING</h2>
 
 <div align="center">
-  <img src="./nowplaying.gif" alt="ACUKER · pixel equalizer" width="800">
+  <img src="./nowplaying.png" alt="ACUKER 路 pixel equalizer" width="800">
 </div>
 
 <!-- hud counters -->
@@ -72,7 +72,7 @@
 </div>
 
 <!-- snake -->
-<h2>🐍 CONTRIBUTION SNAKE</h2>
+<h2>馃悕 CONTRIBUTION SNAKE</h2>
 
 <div align="center">
   <picture>
@@ -83,7 +83,7 @@
 
 <!-- continue -->
 <div align="center">
-  <img src="./continue.gif" alt="ACUKER · continue countdown" width="800">
+  <img src="./continue.png" alt="ACUKER 路 continue countdown" width="800">
 </div>
 
 <!-- footer wave -->
@@ -96,5 +96,5 @@
 </div>
 
 <div align="center">
-  <sub>⚡ INSERT COIN TO CONTINUE ⚡</sub>
+  <sub>鈿?INSERT COIN TO CONTINUE 鈿?/sub>
 </div>

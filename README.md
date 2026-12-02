@@ -4,7 +4,7 @@
 
 <!-- player card -->
 <div align="center">
-  <img src="./player_card.png" alt="ACUKER · retro player card" width="440">
+  <img src="./player_card.png" alt="ACUKER · retro player card" width="800">
 </div>
 
 <!-- terminal -->
@@ -26,14 +26,14 @@
 <h2>📊 PLAYER STATS</h2>
 
 <div align="center">
-  <img src="./stats_card.png" alt="ACUKER · pixel stats HUD" width="440">
+  <img src="./stats_card.png" alt="ACUKER · pixel stats HUD" width="800">
 </div>
 
 <!-- trophy -->
 <h2>🏆 ACHIEVEMENTS</h2>
 
 <div align="center">
-  <img src="./trophy_card.png" alt="ACUKER · pixel achievements" width="440">
+  <img src="./trophy_card.png" alt="ACUKER · pixel achievements" width="800">
 </div>
 
 <!-- skills -->

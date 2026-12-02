@@ -1,44 +1,44 @@
 <div align="center">
-  <img src="./banner.png" alt="ACUKER 路 pixel synthwave banner" width="800">
+  <img src="./banner.png" alt="ACUKER · a sunny pixel farm — welcome home" width="800">
 </div>
 
-<!-- player card -->
+<!-- about me -->
 <div align="center">
-  <img src="./player_card.png" alt="ACUKER 路 retro player card" width="800">
+  <img src="./player_card.png" alt="ACUKER · about me — the farmer's card" width="800">
 </div>
 
-<!-- boot log -->
+<!-- farm log -->
 <div align="center">
-  <img src="./boot_card.png" alt="ACUKER 路 pixel boot log" width="800">
+  <img src="./boot_card.png" alt="FARM.LOG — the day's chores, all OK" width="800">
 </div>
 
-<!-- quests -->
-## 鈿旓笍 CURRENT QUESTS
+<!-- growing -->
+## 🌱 NOW GROWING
 
-- 馃悕 **Python / Node.js / PowerShell** 鈥?daily drivers
-- 馃摎 **LeetCode** 鈥?Top-100 grinding, one problem a day
-- 馃幃 **Pixel art** 鈥?banners & cards drawn pixel by pixel
-- 馃捑 **Git** 鈥?every project deserves a private backup
+- 🌾 **Python / Node.js / PowerShell** — the daily crop
+- 📚 **LeetCode** — watering the Top-100 garden, one problem a day
+- 🎨 **Pixel art** — every banner & card planted pixel by pixel
+- 💾 **Backups** — every project deserves a cozy vault
 
-<!-- stats -->
-<h2>馃搳 PLAYER STATS</h2>
+<!-- garden log -->
+<h2>🌾 GARDEN LOG</h2>
 
 <div align="center">
-  <img src="./stats_card.png" alt="ACUKER 路 pixel stats HUD" width="800">
+  <img src="./stats_card.png" alt="ACUKER · garden log — repos, stars & the plot" width="800">
 </div>
 
-<!-- trophy -->
-<h2>馃弳 ACHIEVEMENTS</h2>
+<!-- medals -->
+<h2>🎖️ MEDALS</h2>
 
 <div align="center">
-  <img src="./trophy_card.png" alt="ACUKER 路 pixel achievements" width="800">
+  <img src="./trophy_card.png" alt="ACUKER · medals earned in the garden" width="800">
 </div>
 
-<!-- skills -->
-<h2>馃洜锔?INVENTORY</h2>
+<!-- toolbox -->
+<h2>🧰 TOOLBOX</h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,nodejs,ps,git,vscode,md&theme=dark" alt="skills">
+  <img src="https://skillicons.dev/icons?i=py,nodejs,ps,git,vscode,md&theme=dark" alt="tools">
 </div>
 
 <div align="center">
@@ -50,51 +50,51 @@
   <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="leetcode">
 </div>
 
-<!-- skill tree -->
-<h2>馃尣 SKILL TREE</h2>
+<!-- tool shed -->
+<h2>🌳 TOOL SHED</h2>
 
 <div align="center">
-  <img src="./skill_card.png" alt="ACUKER 路 pixel skill tree" width="800">
+  <img src="./skill_card.png" alt="ACUKER · the tool shed — skills & levels" width="800">
 </div>
 
 <!-- now playing -->
-<h2>馃幍 NOW PLAYING</h2>
+<h2>🎵 NOW PLAYING</h2>
 
 <div align="center">
-  <img src="./nowplaying.png" alt="ACUKER 路 pixel equalizer" width="800">
+  <img src="./nowplaying.png" alt="ACUKER · now playing — farm radio equalizer" width="800">
 </div>
 
 <!-- hud counters -->
 <div align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&label=REPOS&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FAcuker&color=2de2e3&labelColor=0d1117" alt="repos">
-  <img src="https://img.shields.io/github/stars/Acuker?style=flat-square&color=ffd23f&labelColor=0d1117&label=STARS" alt="stars">
-  <img src="https://komarev.com/ghpvc/?username=Acuker&style=flat-square&color=blueviolet&label=PROFILE+VIEWS" alt="views">
+  <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&label=REPOS&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FAcuker&color=689f38&labelColor=f4e8c8" alt="repos">
+  <img src="https://img.shields.io/github/stars/Acuker?style=flat-square&color=e6a825&labelColor=f4e8c8&label=STARS" alt="stars">
+  <img src="https://komarev.com/ghpvc/?username=Acuker&style=flat-square&color=ff8fab&label=PROFILE+VIEWS" alt="views">
 </div>
 
 <!-- snake -->
-<h2>馃悕 CONTRIBUTION SNAKE</h2>
+<h2>🐍 GARDEN SNAKE</h2>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Acuker/Acuker/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/Acuker/Acuker/output/snake.svg" alt="contribution snake">
+    <img src="https://raw.githubusercontent.com/Acuker/Acuker/output/snake.svg" alt="garden snake wandering the plot">
   </picture>
 </div>
 
-<!-- continue -->
+<!-- sunset -->
 <div align="center">
-  <img src="./continue.png" alt="ACUKER 路 continue countdown" width="800">
+  <img src="./continue.png" alt="sunset countdown — see you tomorrow" width="800">
 </div>
 
 <!-- footer wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2BD6,100:2DE2E3&height=110&section=footer" width="100%" alt="wave">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB74D,100:8BC34A&height=110&section=footer" width="100%" alt="sunset over the meadow">
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Acuker&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" alt="views">
+  <img src="https://komarev.com/ghpvc/?username=Acuker&style=for-the-badge&color=ff8fab&label=PROFILE+VIEWS" alt="views">
   &nbsp;
-  <a href="https://github.com/Acuker?tab=followers"><img src="https://img.shields.io/github/followers/Acuker?style=for-the-badge&color=2de2e3&labelColor=0d1117" alt="followers"></a>
+  <a href="https://github.com/Acuker?tab=followers"><img src="https://img.shields.io/github/followers/Acuker?style=for-the-badge&color=689f38&labelColor=f4e8c8" alt="followers"></a>
 </div>
 
 <div align="center">
-  <sub>鈿?INSERT COIN TO CONTINUE 鈿?/sub>
+  <sub>🌻 GROW EVERY DAY 🌻</sub>
 </div>

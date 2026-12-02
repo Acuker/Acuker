@@ -14,16 +14,15 @@
   <img src="./player_card.png" alt="ACUKER · retro player card" width="440">
 </div>
 
-<!-- separator -->
----
-
+<!-- terminal -->
 ```text
-> ⌨️ C:\Acuker> git commit -m "仍会继续"
-> [main a1b2c3d] 仍会继续
+> ⌨️ C:\Acuker> git commit -m "still going"
+> [main a1b2c3d] still going
 >  1 file changed, +1 -0
 ```
 
-## ⚡ NOW PLAYING
+<!-- quests -->
+## ⚔️ CURRENT QUESTS
 
 - 🐍 **Python / Node.js / PowerShell** — daily drivers
 - 📚 **LeetCode** — Top-100 grinding, one problem a day
@@ -53,12 +52,23 @@
 <h2>🛠️ INVENTORY</h2>
 
 <div align="center">
+  <img src="https://skillicons.dev/icons?i=py,nodejs,ps,git,vscode,md&theme=dark" alt="skills">
+</div>
+
+<div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="python">
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="node">
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="powershell">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="git">
   <img src="https://img.shields.io/badge/VSCode-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="vscode">
   <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="leetcode">
+</div>
+
+<!-- hud counters -->
+<div align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&label=REPOS&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FAcuker&color=2de2e3&labelColor=0d1117" alt="repos">
+  <img src="https://img.shields.io/github/stars/Acuker?style=flat-square&color=ffd23f&labelColor=0d1117&label=STARS" alt="stars">
+  <img src="https://komarev.com/ghpvc/?username=Acuker&style=flat-square&color=blueviolet&label=PROFILE+VIEWS" alt="views">
 </div>
 
 <!-- activity graph -->
@@ -85,4 +95,8 @@
   <img src="https://komarev.com/ghpvc/?username=Acuker&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" alt="views">
   &nbsp;
   <a href="https://github.com/Acuker?tab=followers"><img src="https://img.shields.io/github/followers/Acuker?style=for-the-badge&color=2de2e3&labelColor=0d1117" alt="followers"></a>
+</div>
+
+<div align="center">
+  <sub>⚡ INSERT COIN TO CONTINUE ⚡</sub>
 </div>
